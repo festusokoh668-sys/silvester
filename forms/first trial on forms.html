@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>First Trial Forms</title>
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="nav-logo">📚 Stephen's Portfolio</a>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="../index.html">Home</a></li>
+                <li class="nav-dropdown">
+                    <a href="#">Lessons ▼</a>
+                    <div class="dropdown-menu">
+                        <a href="../lessons/lesson1.html">Lesson 1 - About Me</a>
+                        <a href="../lessons/lesson2 forms.html">Lesson 2 - Forms</a>
+                        <a href="../lessons/lists.html">Lists & Tables</a>
+                    </div>
+                </li>
+                <li class="nav-dropdown">
+                    <a href="#">Forms ▼</a>
+                    <div class="dropdown-menu">
+                        <a href="first trial on forms.html">First Trial Forms</a>
+                        <a href="stephen form.html">School Form</a>
+                    </div>
+                </li>
+                <li class="nav-dropdown">
+                    <a href="#">Projects ▼</a>
+                    <div class="dropdown-menu">
+                        <a href="../projects/webpage.html">Luxury Webpage</a>
+                        <a href="../projects/website1.html">Portfolio Website</a>
+                        <a href="../projects/valentine card for mum.html">Valentine Card</a>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <section class="section">
+            <h1>First Trial Forms</h1>
+            <p>My teacher just told me to do another work and I'm practicing form creation! These examples explore different input types and form structures.</p>
+
+            <h2>Form 1: Basic Information</h2>
+            <p>A simple form collecting personal information.</p>
+            <form method="POST">
+                <div style="margin-bottom: 20px;">
+                    <label for="fname">First name:</label>
+                    <input type="text" id="fname" name="firstname" maxlength="30">
+                </div>
+                <div style="margin-bottom: 20px;">
+                    <label for="lname">Last name:</label>
+                    <input type="text" id="lname" name="lastname" maxlength="30">
+                </div>
+                <div style="margin-bottom: 20px;">
+                    <label for="dob">Date of birth:</label>
+                    <input type="date" id="dob" name="dob">
+                </div>
+                <div style="margin-bottom: 20px;">
+                    <label for="email">Email id:</label>
+                    <input type="email" id="email" name="email" maxlength="30">
+                </div>
+                <div style="margin-bottom: 20px;">
+                    <label for="mobile">Mobile number:</label>
+                    <input type="tel" id="mobile" name="mobile" maxlength="30">
+                </div>
+                <button type="submit">Subscribe</button>
+                <button type="reset">Reset</button>
+            </form>
+
+            <h2 style="margin-top: 50px;">Form 2: Detailed Information</h2>
+            <p>A more comprehensive form with multiple field types.</p>
+            <form method="POST">
+                <div style="margin-bottom: 20px;">
+                    <label for="fname2">First Name:</label>
+                    <input type="text" id="fname2" name="firstname" maxlength="30">
+                </div>
+                <div style="margin-bottom: 20px;">
+                    <label for="lname2">Last Name:</label>
+                    <input type="text" id="lname2" name="lastname" maxlength="30">
+                </div>
+                <div style="margin-bottom: 20px;">
+                    <label for="email2">Email Address:</label>
+                    <input type="email" id="email2" name="email" maxlength="30">
+                </div>
+                <div style="margin-bottom: 20px;">
+                    <label for="phone">Phone #:</label>
+                    <input type="tel" id="phone" name="phone" maxlength="30">
+                </div>
+                <div style="margin-bottom: 20px;">
+                    <label for="address">Address:</label>
+                    <input type="text" id="address" name="address" maxlength="30">
+                </div>
+                <div style="margin-bottom: 20px;">
+                    <label for="city">City:</label>
+                    <input type="text" id="city" name="city" maxlength="30">
+                </div>
+                <div style="margin-bottom: 20px;">
+                    <label for="state">State:</label>
+                    <input type="text" id="state" name="state" maxlength="30">
+                </div>
+                <div style="margin-bottom: 20px;">
+                    <label for="zip">Zip Code:</label>
+                    <input type="text" id="zip" name="zip" maxlength="30">
+                </div>
+                <div style="margin-bottom: 20px;">
+                    <label for="website">Website or domain name:</label>
+                    <input type="url" id="website" name="website" maxlength="30">
+                </div>
+                <div style="margin-bottom: 20px;">
+                    <label for="interested">Are you interested?</label>
+                    <div style="margin-top: 10px;">
+                        <input type="radio" name="interested" value="yes"> Yes
+                        <input type="radio" name="interested" value="no"> No
+                    </div>
+                </div>
+                <div style="margin-bottom: 20px;">
+                    <label for="desc">Projects description:</label>
+                    <textarea id="desc" name="description" placeholder="Tell us about your projects"></textarea>
+                </div>
+                <button type="submit">Send</button>
+                <button type="reset">Reset</button>
+            </form>
+
+            <h2 style="margin-top: 50px;">Form 3: Admin Panel</h2>
+            <p>A form simulating an admin or user management interface.</p>
+            <form method="POST">
+                <div style="margin-bottom: 20px;">
+                    <label for="username">User name:</label>
+                    <input type="text" id="username" name="username" maxlength="30">
+                </div>
+                <div style="margin-bottom: 20px;">
+                    <label for="pwd">Password:</label>
+                    <input type="password" id="pwd" name="password" maxlength="30">
+                </div>
+                <div style="margin-bottom: 20px;">
+                    <label for="cityadmin">City of:</label>
+                    <input type="text" id="cityadmin" name="city" maxlength="30">
+                </div>
+                <div style="margin-bottom: 20px;">
+                    <label for="employment">Employment:</label>
+                    <input type="text" id="employment" name="employment" maxlength="30">
+                </div>
+                <div style="margin-bottom: 20px;">
+                    <label for="server">Web server:</label>
+                    <input type="text" id="server" name="server" placeholder="--choose a server--">
+                </div>
+                <div style="margin-bottom: 20px;">
+                    <label>Role:</label>
+                    <div style="margin-top: 10px;">
+                        <input type="radio" name="role" value="Admin"> Admin
+                        <input type="radio" name="role" value="Engineer"> Engineer
+                        <input type="radio" name="role" value="Manager"> Manager
+                        <input type="radio" name="role" value="Guest"> Guest
+                    </div>
+                </div>
+                <div style="margin-bottom: 20px;">
+                    <label>Services:</label>
+                    <div style="margin-top: 10px;">
+                        <input type="checkbox" name="service" value="mail"> Mail
+                        <input type="checkbox" name="service" value="payroll"> Payroll
+                        <input type="checkbox" name="service" value="self_service"> Self Service
+                    </div>
+                </div>
+                <button type="submit">Login</button>
+                <button type="reset">Reset</button>
+            </form>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Stephen Okoh. All rights reserved. | Learning Web Development</p>
+    </footer>
+</body>
+</html>
+            <p>First name:
+                <input type="text" name="username" size="15"
+                maxlenght="30">
+            </p>
+            <p>Last name:
+                <input type="text" name="username" size="15"
+                maxlenght="30">
+            </p>
+            <p>Date of birth
+                <input type="date" name="username" size="15"
+                maxlenght="30">
+            </p>
+            <p>Email id
+                <input type="text" name="username" size="15"
+                maxlenght="30">
+            </p>
+            <p>mobile number
+                <input type="tel" name="mobile number" size="15"
+                maxlenght="30">
+            </p>
+            <input type="submit" name="subscribe"
+                value="subscribe">
+                <input type="reset" name="reset"
+                value="reset">
+        </form>
+        <h2>SECOND FORM</h2>
+        <p>
+            This is the second form that 
+            my teacher CMJ(Club Master John)
+            gave me ummmm this one is way more harder 
+            than the first one ok let's get into it
+        </p>
+        <forms actions="https//www,google.com">
+            <p>First Name
+                <input type="text" name="username"
+                size="15" maxlenght="30">
+            </p>
+            <p>Last Name
+                  <input type="text" name="username"
+                size="15" maxlenght="30">
+            </p>
+            <p>Email Address
+              <input type="text" name="username"
+                size="15" maxlenght="30">
+                </p>
+                <p>Phone #
+              <input type="tel" name="phone"
+                size="15" maxlenght="30">
+                </p>
+                <p>Address
+              <input type="text" name="username"
+                size="15" maxlenght="30">
+                </p>
+                <p>City
+              <input type="text" name="username"
+                size="15" maxlenght="30">
+                </p>
+                <p>State
+              <input type="text" name="username"
+                size="15" maxlenght="30">
+                </p>
+                <p>Zip Code
+              <input type="text" name="username"
+                size="15" maxlenght="30">
+                </p>
+                <p>Website or domain name
+              <input type="url" name="username"
+                size="15" maxlenght="30">
+                </p>
+                <p>
+                <br />
+                <input type="radio" name="genre" 
+                value="rock" checked="checked" /> Yes
+                </p>
+                 <input type="radio" name="genre"
+                  value="pop" />No
+                  <p></p>
+            <textarea name="comments" col="20 row=4" 
+            placeholder="projects description">
+            </textarea> 
+            <p>
+            <input type="submit" name="send"
+                value="send">
+                </p>
+        </forms>
+        <h2>THIRD FORM</h2>
+        <forms>
+            <p>User name
+                <input type="text" name="username"
+                size="15" maxlenght="30">
+            </p>
+            <p>Password
+                <input type="password" name="username"
+                size="15" maxlenght="30">
+            </p>
+            <p>City of
+                <input type="text" name="username"
+                size="15" maxlenght="30">
+            </p>
+            <p>Employment
+                <input type="text" name="username"
+                size="15" maxlenght="30">
+            </p>
+            <p>Web server
+                <input type="text" name="username"
+                size="15" maxlenght="30" placeholder="--choose a server--">
+            </p>
+            <p>
+                <input type="radio" name="genre" 
+                value="rock" checked="checked" /> Admin
+                </p>
+                <p>
+                <input type="radio" name="genre" 
+                value="rock" checked="checked" />Engineer 
+                </p>
+                <p>
+                <input type="radio" name="genre" 
+                value="rock" checked="checked" />Manager
+                </p>
+                <p>
+                <input type="radio" name="genre" 
+                value="rock" checked="checked" />Guest
+                </p>
+            </br>
+                    <p>
+                <input type="checkbox" name="service" 
+                value="itunes" checked="checked" /> mail
+                </p>
+                <input type="checkbox" name="service" 
+                value="itunes" checked="checked" /> payroll
+                </p>
+                <p>
+                <input type="checkbox" name="service" 
+                value="itunes" checked="checked" />self_service
+                </p>
+                <p>
+            <input type="submit" name="login"
+                value="login">
+            <input type="submit" name="reset"
+                value="reset">
+                </p>
+        </forms>
+    </body>
+</html>

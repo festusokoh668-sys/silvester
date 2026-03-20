@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Information Form</title>
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="nav-logo">📚 Stephen's Portfolio</a>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="../index.html">Home</a></li>
+                <li class="nav-dropdown">
+                    <a href="#">Lessons ▼</a>
+                    <div class="dropdown-menu">
+                        <a href="../lessons/lesson1.html">Lesson 1 - About Me</a>
+                        <a href="../lessons/lesson2 forms.html">Lesson 2 - Forms</a>
+                        <a href="../lessons/lists.html">Lists & Tables</a>
+                    </div>
+                </li>
+                <li class="nav-dropdown">
+                    <a href="#">Forms ▼</a>
+                    <div class="dropdown-menu">
+                        <a href="first trial on forms.html">First Trial Forms</a>
+                        <a href="stephen form.html">School Form</a>
+                    </div>
+                </li>
+                <li class="nav-dropdown">
+                    <a href="#">Projects ▼</a>
+                    <div class="dropdown-menu">
+                        <a href="../projects/webpage.html">Luxury Webpage</a>
+                        <a href="../projects/website1.html">Portfolio Website</a>
+                        <a href="../projects/valentine card for mum.html">Valentine Card</a>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <section class="section">
+            <h1>School Information Form</h1>
+            <p>This form was created by Stephen Okoh to collect school-related information and feedback.</p>
+
+            <h2>School Fees Structure</h2>
+            <p>The following table shows the fee structure for different grade levels:</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Grade Level</th>
+                        <th>Annual Fees</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>CRECHE</td>
+                        <td>₦50,000</td>
+                    </tr>
+                    <tr>
+                        <td>KINDERGARTEN</td>
+                        <td>₦70,000</td>
+                    </tr>
+                    <tr>
+                        <td>KG</td>
+                        <td>₦90,000</td>
+                    </tr>
+                    <tr>
+                        <td>NURSERY</td>
+                        <td>₦110,000</td>
+                    </tr>
+                    <tr>
+                        <td>PRIMARY</td>
+                        <td>₦130,000</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h2 style="margin-top: 40px;">Information Submission</h2>
+            <form method="POST">
+                <div style="margin-bottom: 20px;">
+                    <label for="parentname">Parents/Guardian Name:</label>
+                    <input type="text" id="parentname" name="parent_name" maxlength="50" required>
+                </div>
+
+                <div style="margin-bottom: 20px;">
+                    <label for="teachername">Class Teacher's Name:</label>
+                    <input type="text" id="teachername" name="teacher_name" maxlength="50" required>
+                </div>
+
+                <div style="margin-bottom: 20px;">
+                    <label for="feedback">Please tell us what you think about our school:</label>
+                    <textarea id="feedback" name="feedback" placeholder="Share your feedback and comments..."></textarea>
+                </div>
+
+                <button type="submit">Submit</button>
+                <button type="reset">Clear Form</button>
+            </form>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Stephen Okoh. All rights reserved. | Learning Web Development</p>
+    </footer>
+</body>
+</html>
+        <table border="" bgcolor="lightgray">
+            <tr>
+                <th colspan="2">FEES</th>
+            </tr>
+            <tr>
+                <th scope="row">KINDERGARTEN</th>
+                <th scope="row">50000</th>
+            </tr>
+            <tr>
+                <th scope="row">CRECHE</th>
+                <TH scope="row">70000</TH>
+            </tr>
+            <tr>
+                <th scope="row">KG</th>
+                <th scope="row">90000</th>
+            </tr>
+            <tr>
+                <th scope="row">NURSERY</th>
+                <th scope="row">110000</th>
+            </tr>
+            <tr>
+                <th scope="row">PRIMARY</th>
+                <th scope="row">130000</th>
+            </tr>
+        </table>
+        <forms actions="https//ww.google.com">
+            <p>Parents/Guardian name:
+                <input type="text" name="username" size="15"
+                maxlength="20">
+            </p>
+        </forms>
+        <forms actions="https//ww.google.com">
+            <p>Class Teachers name:
+                <input type="text" name="username" size="15"
+                maxlength="20">
+            </p>
+            </forms>
+            <forms actions="https//www.google.com">
+            <p>Pls tell us what you think about our school</p>
+            <textarea name="comments" col="20 row=4" 
+            placeholder="Enter yourcomments"></textarea>
+        </forms>
+    </body>
+</html>

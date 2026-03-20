@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms - Lesson 2</title>
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="nav-logo">📚 Stephen's Portfolio</a>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="../index.html">Home</a></li>
+                <li class="nav-dropdown">
+                    <a href="#">Lessons ▼</a>
+                    <div class="dropdown-menu">
+                        <a href="lesson1.html">Lesson 1 - About Me</a>
+                        <a href="lesson2 forms.html">Lesson 2 - Forms</a>
+                        <a href="lists.html">Lists & Tables</a>
+                    </div>
+                </li>
+                <li class="nav-dropdown">
+                    <a href="#">Forms ▼</a>
+                    <div class="dropdown-menu">
+                        <a href="../forms/first trial on forms.html">First Trial Forms</a>
+                        <a href="../forms/stephen form.html">School Form</a>
+                    </div>
+                </li>
+                <li class="nav-dropdown">
+                    <a href="#">Projects ▼</a>
+                    <div class="dropdown-menu">
+                        <a href="../projects/webpage.html">Luxury Webpage</a>
+                        <a href="../projects/website1.html">Portfolio Website</a>
+                        <a href="../projects/valentine card for mum.html">Valentine Card</a>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <section class="section">
+            <h1>Forms - Lesson 2</h1>
+            
+            <h2>Basic Form Elements</h2>
+            <p>This form demonstrates fundamental HTML form input types including text fields, password inputs, and date pickers.</p>
+            
+            <form method="POST" action="https://www.google.com">
+                <div style="margin-bottom: 20px;">
+                    <label for="username">Username:</label>
+                    <input type="text" id="username" name="username" maxlength="30" required>
+                </div>
+                
+                <div style="margin-bottom: 20px;">
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password" maxlength="15" required>
+                </div>
+                
+                <div style="margin-bottom: 20px;">
+                    <label for="date">Date:</label>
+                    <input type="date" id="date" name="date" required>
+                </div>
+                
+                <button type="submit">Submit Form</button>
+                <button type="reset">Clear Form</button>
+            </form>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Stephen Okoh. All rights reserved. | Learning Web Development</p>
+    </footer>
+</body>
+</html>
